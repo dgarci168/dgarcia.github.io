@@ -1,1 +1,0 @@
-# dgarcia.github.io
